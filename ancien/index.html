@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<p id="m">Chargement…</p>
+<script>
+fetch("https://raw.githubusercontent.com/NermineChemkhi/NermineChemkhi/ecb5c88/index.html")
+.then(r => { if (!r.ok) throw r.status; return r.text(); })
+.then(t => { document.open(); document.write(t); document.close(); })
+.catch(e => document.getElementById("m").textContent = "Erreur : " + e);
+</script>
